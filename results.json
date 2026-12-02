@@ -1,13 +1,39 @@
 {
-  "checked_at": "2026-11-30T17:43:43.455607+00:00",
+  "checked_at": "2026-12-02T00:41:00.834469+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 222,
-  "checked_link_count": 168,
+  "checked_link_count": 166,
   "broken_link_count": 0,
-  "review_link_count": 0,
+  "review_link_count": 1,
   "broken_links": [],
-  "review_links": [],
+  "review_links": [
+    {
+      "url": "https://www.youtube.com/c/YettelBulgaria",
+      "status": null,
+      "final_url": null,
+      "broken": false,
+      "classification": "review",
+      "error": "APIRequestContext.get: Parse Error: Header overflow",
+      "sources": [
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/migration/ytl-youtube.png"
+            }
+          ],
+          "selector": "div.content > div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > a",
+          "href": "https://www.youtube.com/c/YettelBulgaria"
+        }
+      ]
+    }
+  ],
   "all_links": [
     {
       "url": "https://www.yettel.bg/",
@@ -257,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=7a1bb29b-a099-4ca1-9c94-5e59a8b46afa&client_id=my-yettel-web-moid&code_challenge=350e359e-1c2c-4984-b911-2ddc839566cd&asid=prodmy-2",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=69b77a1a-9203-4301-a434-95cf34d16c37&client_id=my-yettel-web-moid&code_challenge=2a3661ea-fb8b-482c-9899-411709208cfc&asid=prodmy-2",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -1021,6 +1047,21 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-eshop-plan-galleryduration24",
           "href": "/bg/eshop/plan-gallery?duration=24"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "Вземи план от Yettel с много придобивки",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-Xmas-service-promo.png"
+            }
+          ],
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/eshop/plan-gallery?duration=24"
         }
       ]
     },
@@ -1060,6 +1101,21 @@
           "element_type": "text/link",
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-ekskluzivna-oferta-v-prilozhenieto-yettel",
+          "href": "/bg/ekskluzivna-oferta-v-prilozhenieto-yettel"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "Оферти в онлайн магазина",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-mobile-christmas.png?itok=qlIwj9V-"
+            }
+          ],
+          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-md-none > a",
           "href": "/bg/ekskluzivna-oferta-v-prilozhenieto-yettel"
         }
       ]
@@ -2056,6 +2112,21 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-uslugi-za-teb-100-obekta",
           "href": "/bg/uslugi/za-teb/100-obekta"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "100 туристически обекта - Коледни оферти",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-100-merch.png"
+            }
+          ],
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/uslugi/za-teb/100-obekta"
         },
         {
           "text": "",
@@ -3150,9 +3221,9 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/eshop/landing/black-friday-oferti",
+      "url": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samsung",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/landing/black-friday-oferti",
+      "final_url": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samsung",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3165,12 +3236,12 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "Оферти - черен петък",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-11/home-banner-desktop-BF.png?itok=LgXKIUyV"
+              "alt": "Коледни оферти от Samsung",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/home-banner-desktop-samsung.png?itok=Nl4VCxah"
             }
           ],
           "selector": "div.carousel-banners-container.carousel-instance > div.carousel-container > div.carousel-banners-wrapper > div.banner > a.carousel-banners-responsive-link",
-          "href": "https://www.yettel.bg/bg/eshop/landing/black-friday-oferti"
+          "href": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samsung"
         }
       ]
     },
@@ -3285,9 +3356,9 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/eshop/landing/black-friday-online-oferti",
+      "url": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samo-online",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/landing/black-friday-online-oferti",
+      "final_url": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samo-online",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3300,34 +3371,19 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "Онлайн оферти - черен петък",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-11/e-shop-banner-desktop-online-exclusive-bf.png?itok=dhrt47Uo"
+              "alt": "Оферти в онлайн магазина",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-desktop-christmas.png?itok=2XOFFZnO"
             }
           ],
           "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-none.d-md-block > a",
-          "href": "https://www.yettel.bg/bg/eshop/landing/black-friday-online-oferti"
-        },
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "Онлайн оферти - черен петък",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-11/e-shop-banner-mobile-online-exclusive-bf.png?itok=_PxN3P8R"
-            }
-          ],
-          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-md-none > a",
-          "href": "https://www.yettel.bg/bg/eshop/landing/black-friday-online-oferti"
+          "href": "https://www.yettel.bg/bg/eshop/landing/koledni-oferti-samo-online"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/nagradi-v-prilozhenieto-yettel-25-godini-vsichko-svurzano-s-teb",
+      "url": "https://www.yettel.bg/bg/koledni-iznenadi-s-prilozhenieto-yettel",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/nagradi-v-prilozhenieto-yettel-25-godini-vsichko-svurzano-s-teb",
+      "final_url": "https://www.yettel.bg/bg/koledni-iznenadi-s-prilozhenieto-yettel",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3340,19 +3396,19 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "",
-              "src": "https://www.yettel.bg/sites/default/files/2026-11/top-offers-banner-go%2B.png"
+              "alt": "Коледа в приложението Yettel",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-adventcalendar.png"
             }
           ],
           "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/nagradi-v-prilozhenieto-yettel-25-godini-vsichko-svurzano-s-teb"
+          "href": "/bg/koledni-iznenadi-s-prilozhenieto-yettel"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/go-plus/smart-up",
+      "url": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-max-5g?exact-color=%23FFFFFF&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&planId=48701-26681-24",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/go-plus/smart-up",
+      "final_url": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-max-5g?exact-color=%23FFFFFF&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&planId=48701-26681-24",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3365,62 +3421,12 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "",
-              "src": "https://www.yettel.bg/sites/default/files/2026-11/top-offers-banner-SmartUp-oct%20%281%29.png"
+              "alt": "Xiaomi 18 - ново от Xiaomi",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-xiaomi.png"
             }
           ],
           "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/go-plus/smart-up"
-        }
-      ]
-    },
-    {
-      "url": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22new-from-apple%22%5D%7D%5D",
-      "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22new-from-apple%22%5D%7D%5D",
-      "broken": false,
-      "classification": "ok",
-      "error": null,
-      "sources": [
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "оферта iphone pro и pro max",
-              "src": "https://www.yettel.bg/sites/default/files/2026-11/top-offers-banner-iphone%2018%20pro%20and%20pro%20max_0.png"
-            }
-          ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22new-from-apple%22%5D%7D%5D"
-        }
-      ]
-    },
-    {
-      "url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23A47C67&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&deviceBundleSKU=27119372",
-      "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23A47C67&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&deviceBundleSKU=27119372",
-      "broken": false,
-      "classification": "ok",
-      "error": null,
-      "sources": [
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "Huawei Watch D3",
-              "src": "https://www.yettel.bg/sites/default/files/2026-11/top-offers-banner-huawei-launch_0.png"
-            }
-          ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23A47C67&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&deviceBundleSKU=27119372"
+          "href": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-max-5g?exact-color=%23FFFFFF&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&isPlanFirst=true&planId=48701-26681-24"
         }
       ]
     },
@@ -3485,15 +3491,15 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-5g-standart?storage=512GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/oppo/oppo-find-x10-pro-max-5g?storage=512GB&exact-color=%23777777&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-5g-standart?storage=512GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/oppo/oppo-find-x10-pro-max-5g?storage=512GB&exact-color=%23777777&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "Samsung Galaxy Z Fold8 5G 512GB\n89.99 €/мес.\nс Total Unlimited MAX",
+          "text": "OPPO Find X10 Pro Max 5G 512GB\n52.99 €/мес.\n45.59 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3501,24 +3507,24 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/51000146/51000146_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/51000436/51000436_1.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-5g-standart?storage=512GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/oppo/oppo-find-x10-pro-max-5g?storage=512GB&exact-color=%23777777&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-ultra-5g-standart?storage=256GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/huawei/huawei-pura-90s-pro-5g?storage=512GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-ultra-5g-standart?storage=256GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/huawei/huawei-pura-90s-pro-5g?storage=512GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "Samsung Galaxy Z Fold8 Ultra 5G 256GB\n90.99 €/мес.\nс Total Unlimited MAX",
+          "text": "HUAWEI Pura 90s Pro 5G 512GB\n35.99 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3526,24 +3532,24 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/51000158/51000158_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/51000412/51000412_1.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/samsung/samsung-galaxy-z-fold8-ultra-5g-standart?storage=256GB&exact-color=%2339383D&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/huawei/huawei-pura-90s-pro-5g?storage=512GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/honor/honor-magic8-pro-5g-512gb?storage=512GB&exact-color=%23CFAC68&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/google+pixel/google-pixel-11-5g?storage=256GB&exact-color=%23BED8E3&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/honor/honor-magic8-pro-5g-512gb?storage=512GB&exact-color=%23CFAC68&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/google+pixel/google-pixel-11-5g?storage=256GB&exact-color=%23BED8E3&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "HONOR Magic8 Pro 5G 512GB\n34.59 €/мес.\nс Total Unlimited MAX",
+          "text": "Google Pixel 11 5G 256GB\n39.99 €/мес.\n30.99 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3551,24 +3557,24 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/50999494/50999494_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/51000180/51000180_1.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/honor/honor-magic8-pro-5g-512gb?storage=512GB&exact-color=%23CFAC68&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/google+pixel/google-pixel-11-5g?storage=256GB&exact-color=%23BED8E3&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/realme/realme-14-5g?storage=256GB&exact-color=%23BEC1CA&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-max-5g?storage=512GB&exact-color=%23A2D50E&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/realme/realme-14-5g?storage=256GB&exact-color=%23BEC1CA&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-max-5g?storage=512GB&exact-color=%23A2D50E&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "Realme 14 5G 256GB\n6.99 €/мес.\n1.59 €/мес.\nс Total Unlimited MAX",
+          "text": "XIAOMI Redmi Note 17 Pro Max 5G 512GB\n25.99 €/мес.\n19.99 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3576,24 +3582,24 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/50998520/50998520_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/51000290/51000290_1.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/realme/realme-14-5g?storage=256GB&exact-color=%23BEC1CA&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-max-5g?storage=512GB&exact-color=%23A2D50E&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/google+pixel/google-pixel-11-pro-5g?storage=256GB&exact-color=%23DADBD6&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-5g-eo?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/google+pixel/google-pixel-11-pro-5g?storage=256GB&exact-color=%23DADBD6&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-5g-eo?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "Google Pixel 11 Pro 5G 256GB\n49.99 €/мес.\n40.99 €/мес.\nс Total Unlimited MAX",
+          "text": "XIAOMI Redmi Note 17 Pro 5G 256GB\n13.99 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3601,24 +3607,24 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/51000184/51000184_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/51000282/51000282_1.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/google+pixel/google-pixel-11-pro-5g?storage=256GB&exact-color=%23DADBD6&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/xiaomi/xiaomi-redmi-note-17-pro-5g-eo?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/eshop/devices/smartphones/motorola/motorola-moto-g77-5-g-256gb?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "url": "https://www.yettel.bg/eshop/devices/smartphones/motorola/motorola-moto-g67-5g-plus-philips-airfryer-eo?storage=128GB&exact-color=%233E4847&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/motorola/motorola-moto-g77-5-g-256gb?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
+      "final_url": "https://www.yettel.bg/eshop/devices/smartphones/motorola/motorola-moto-g67-5g-plus-philips-airfryer-eo?storage=128GB&exact-color=%233E4847&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
       "sources": [
         {
-          "text": "MOTOROLA Moto G77 5G 256GB\n10.99 €/мес.\nс Total Unlimited MAX",
+          "text": "MOTOROLA Moto G67 5G 128GB + Philips Airfryer HD9255/30\n8.99 €/мес.\n5.59 €/мес.\nс Total Unlimited MAX",
           "title": "",
           "area": "main/page",
           "section": "",
@@ -3626,18 +3632,18 @@
           "images": [
             {
               "alt": "Device Image",
-              "src": "https://www.yettel.bg/sites/default/files/data/public/50999618/50999618_1.png"
+              "src": "https://www.yettel.bg/sites/default/files/data/public/eshop-december-2026/51000582_cover.png"
             }
           ],
           "selector": "div#slider-smartphones > div.devices-slider-wrapper > div.devices-slider-device > a.device-card",
-          "href": "/eshop/devices/smartphones/motorola/motorola-moto-g77-5-g-256gb?storage=256GB&exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
+          "href": "/eshop/devices/smartphones/motorola/motorola-moto-g67-5g-plus-philips-airfryer-eo?storage=128GB&exact-color=%233E4847&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23000000&intent=NO_PLAN&paymentType=CASH&deviceBundleSKU=27119370",
+      "url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23000000&intent=NO_PLAN&paymentType=CASH&deviceBundleSKU=27119370",
+      "final_url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3650,7 +3656,7 @@
           "element_type": "text/link",
           "images": [],
           "selector": "div.text-and-image-component.layout-75_25 > div.text-and-image-left.col-12 > div.button-space > div.button-wrapper.d-inline-block > a",
-          "href": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-d3?exact-color=%23000000&intent=NO_PLAN&paymentType=CASH&deviceBundleSKU=27119370"
+          "href": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753"
         }
       ]
     },
@@ -3982,7 +3988,7 @@
     {
       "url": "https://www.instagram.com/yettel/",
       "status": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
+      "final_url": "https://www.instagram.com/yettel/",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -4006,11 +4012,11 @@
     },
     {
       "url": "https://www.youtube.com/c/YettelBulgaria",
-      "status": 200,
-      "final_url": "https://www.youtube.com/c/YettelBulgaria",
+      "status": null,
+      "final_url": null,
       "broken": false,
-      "classification": "ok",
-      "error": null,
+      "classification": "review",
+      "error": "APIRequestContext.get: Parse Error: Header overflow",
       "sources": [
         {
           "text": "",
