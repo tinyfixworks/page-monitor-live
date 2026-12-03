@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-02T00:41:00.834469+00:00",
+  "checked_at": "2026-12-03T05:52:57.139571+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 222,
-  "checked_link_count": 166,
+  "checked_link_count": 167,
   "broken_link_count": 0,
   "review_link_count": 1,
   "broken_links": [],
   "review_links": [
     {
-      "url": "https://www.youtube.com/c/YettelBulgaria",
-      "status": null,
-      "final_url": null,
+      "url": "https://www.instagram.com/yettel/",
+      "status": 429,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
       "broken": false,
       "classification": "review",
-      "error": "APIRequestContext.get: Parse Error: Header overflow",
+      "error": null,
       "sources": [
         {
           "text": "",
@@ -24,12 +24,12 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "",
-              "src": "https://www.yettel.bg/sites/default/files/migration/ytl-youtube.png"
+              "alt": "Instagram",
+              "src": "https://www.yettel.bg/sites/default/files/inline-images/instagram-white.png"
             }
           ],
           "selector": "div.content > div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > a",
-          "href": "https://www.youtube.com/c/YettelBulgaria"
+          "href": "https://www.instagram.com/yettel/"
         }
       ]
     }
@@ -283,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=69b77a1a-9203-4301-a434-95cf34d16c37&client_id=my-yettel-web-moid&code_challenge=2a3661ea-fb8b-482c-9899-411709208cfc&asid=prodmy-2",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=01e1c006-87de-458d-876b-1cf5cddb9475&client_id=my-yettel-web-moid&code_challenge=ee8c8dbb-ecc7-4dc4-8478-a96b4d196268&asid=prodmy-1",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -2121,23 +2121,8 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "100 туристически обекта - Коледни оферти",
-              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-100-merch.png"
-            }
-          ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/uslugi/za-teb/100-obekta"
-        },
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
               "alt": "100 обекта - мърч",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-11/Banner_Desktop_100NTS.png?itok=OB7HPYWQ"
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/desktop%20100nto.png?itok=PzuWlfyw"
             }
           ],
           "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-none.d-md-block > a",
@@ -2152,7 +2137,7 @@
           "images": [
             {
               "alt": "100 обекта - мърч",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-11/Banner_Mobile_100NTS.png?itok=OpBon8Oa"
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/mobile%20100nto.png?itok=VmNXgDzf"
             }
           ],
           "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-md-none > a",
@@ -3381,6 +3366,31 @@
       ]
     },
     {
+      "url": "https://www.yettel.bg/bg/eshop/landing/koledni-ustroystva-s-plan",
+      "status": 200,
+      "final_url": "https://www.yettel.bg/bg/eshop/landing/koledni-ustroystva-s-plan",
+      "broken": false,
+      "classification": "ok",
+      "error": null,
+      "sources": [
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "Коледни оферти с до -250 евро",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-christmas-250-euro.png"
+            }
+          ],
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/eshop/landing/koledni-ustroystva-s-plan"
+        }
+      ]
+    },
+    {
       "url": "https://www.yettel.bg/bg/koledni-iznenadi-s-prilozhenieto-yettel",
       "status": 200,
       "final_url": "https://www.yettel.bg/bg/koledni-iznenadi-s-prilozhenieto-yettel",
@@ -3396,8 +3406,8 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "Коледа в приложението Yettel",
-              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-adventcalendar.png"
+              "alt": "Коледна пътека в приложението Yettel",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-adventcalendar-26.png"
             }
           ],
           "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
@@ -3911,9 +3921,9 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/sites/default/files/2026-11/brochure%20Black%20Friday%20for%20web%20by%20pages_18.11.pdf",
+      "url": "https://www.yettel.bg/sites/default/files/2026-12/web%20Promo%20leaflet%20December%202026.pdf",
       "status": 200,
-      "final_url": "https://www.yettel.bg/sites/default/files/2026-11/brochure%20Black%20Friday%20for%20web%20by%20pages_18.11.pdf",
+      "final_url": "https://www.yettel.bg/sites/default/files/2026-12/web%20Promo%20leaflet%20December%202026.pdf",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3927,11 +3937,11 @@
           "images": [
             {
               "alt": "",
-              "src": "https://www.yettel.bg/sites/default/files/inline-images/cat-nov-lime.png"
+              "src": "https://www.yettel.bg/sites/default/files/inline-images/promo_leaflet_page1%201.png"
             }
           ],
-          "selector": "div.content > div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > a",
-          "href": "/sites/default/files/2026-11/brochure%20Black%20Friday%20for%20web%20by%20pages_18.11.pdf"
+          "selector": "div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > p > a",
+          "href": "https://www.yettel.bg/sites/default/files/2026-12/web%20Promo%20leaflet%20December%202026.pdf"
         }
       ]
     },
@@ -3987,10 +3997,10 @@
     },
     {
       "url": "https://www.instagram.com/yettel/",
-      "status": 200,
-      "final_url": "https://www.instagram.com/yettel/",
+      "status": 429,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
       "broken": false,
-      "classification": "ok",
+      "classification": "review",
       "error": null,
       "sources": [
         {
@@ -4012,11 +4022,11 @@
     },
     {
       "url": "https://www.youtube.com/c/YettelBulgaria",
-      "status": null,
-      "final_url": null,
+      "status": 200,
+      "final_url": "https://www.youtube.com/c/YettelBulgaria",
       "broken": false,
-      "classification": "review",
-      "error": "APIRequestContext.get: Parse Error: Header overflow",
+      "classification": "ok",
+      "error": null,
       "sources": [
         {
           "text": "",
