@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T14:52:01.406602+00:00",
+  "checked_at": "2026-12-07T17:50:47.004751+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 223,
@@ -257,7 +257,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=a8ca6ed9-0ff4-49a9-a91a-44d226360ab7&client_id=my-yettel-web-moid&code_challenge=19007f89-0a33-43df-921b-34a61ddf3151&asid=prodmy-2",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=0a3a0ca5-c008-4a76-ba92-26b3afe5b2f7&client_id=my-yettel-web-moid&code_challenge=7ec43a46-5ef1-453e-91c0-683f79da5ec0&asid=prodmy-1",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3645,9 +3645,9 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753",
+      "url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/locon/locon-watch-luna?exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&deviceBundleSKU=27119344&planId=48737-26684",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753",
+      "final_url": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/locon/locon-watch-luna?exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&deviceBundleSKU=27119344&planId=48737-26684",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3660,7 +3660,7 @@
           "element_type": "text/link",
           "images": [],
           "selector": "div.text-and-image-component.layout-75_25 > div.text-and-image-left.col-12 > div.button-space > div.button-wrapper.d-inline-block > a",
-          "href": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/huawei/huawei-watch-ultimate-2-green?exact-color=%23A2D50E&intent=NO_PLAN&paymentType=LEASE&deviceBundleSKU=27117753"
+          "href": "https://www.yettel.bg/bg/eshop/devices/smart_wearables/locon/locon-watch-luna?exact-color=%23000000&intent=NEW_ACTIVATION&paymentType=LEASE&deviceBundleSKU=27119344&planId=48737-26684"
         }
       ]
     },
