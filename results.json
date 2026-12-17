@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T16:28:31.390482+00:00",
+  "checked_at": "2026-12-17T12:03:26.362410+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 224,
@@ -283,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=41d5273b-836f-4ec2-a316-bed79f7c1346&client_id=my-yettel-web-moid&code_challenge=697f7de3-4330-4b4b-9959-fef6dc5569a1&asid=prodmy-1",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=fed9ce91-2e4f-4a95-97e8-709273997bcc&client_id=my-yettel-web-moid&code_challenge=15ce596d-d641-4335-9f9a-22b6e7ec6ce7&asid=prodmy-2",
       "broken": false,
       "classification": "ok",
       "error": null,
