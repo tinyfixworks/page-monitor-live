@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-17T12:03:26.362410+00:00",
+  "checked_at": "2026-12-18T11:45:28.799051+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
-  "discovered_link_count": 224,
-  "checked_link_count": 169,
+  "discovered_link_count": 225,
+  "checked_link_count": 170,
   "broken_link_count": 0,
   "review_link_count": 1,
   "broken_links": [],
@@ -283,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=fed9ce91-2e4f-4a95-97e8-709273997bcc&client_id=my-yettel-web-moid&code_challenge=15ce596d-d641-4335-9f9a-22b6e7ec6ce7&asid=prodmy-2",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=f9859963-bb63-47dc-8524-131d9b499160&client_id=my-yettel-web-moid&code_challenge=6d28d3ad-a4a4-455a-a74d-74068b9abb1d&asid=prodmy-1",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3227,6 +3227,31 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-ustoychivo-razvitie-online-security",
           "href": "/bg/ustoychivo-razvitie/online-security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.yettel.bg/bg/detski-komplekti-s-plan-junior",
+      "status": 200,
+      "final_url": "https://www.yettel.bg/bg/detski-komplekti-s-plan-junior",
+      "broken": false,
+      "classification": "ok",
+      "error": null,
+      "sources": [
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "План Junior промо",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/hero-banner-desktop-JuniorOffer.png?itok=YMLRYhCZ"
+            }
+          ],
+          "selector": "div.carousel-banners-container.carousel-instance > div.carousel-container > div.carousel-banners-wrapper > div.banner > a.carousel-banners-responsive-link",
+          "href": "/bg/detski-komplekti-s-plan-junior"
         }
       ]
     },
