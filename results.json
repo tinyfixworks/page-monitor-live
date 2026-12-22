@@ -1,39 +1,13 @@
 {
-  "checked_at": "2026-12-21T13:46:54.361155+00:00",
+  "checked_at": "2026-12-22T13:09:55.189054+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 224,
   "checked_link_count": 169,
   "broken_link_count": 0,
-  "review_link_count": 1,
+  "review_link_count": 0,
   "broken_links": [],
-  "review_links": [
-    {
-      "url": "https://www.instagram.com/yettel/",
-      "status": 429,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
-      "broken": false,
-      "classification": "review",
-      "error": null,
-      "sources": [
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "Instagram",
-              "src": "https://www.yettel.bg/sites/default/files/inline-images/instagram-white.png"
-            }
-          ],
-          "selector": "div.content > div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > a",
-          "href": "https://www.instagram.com/yettel/"
-        }
-      ]
-    }
-  ],
+  "review_links": [],
   "all_links": [
     {
       "url": "https://www.yettel.bg/",
@@ -283,7 +257,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=a3013bc0-e70f-4c7e-8066-b5b99244f617&client_id=my-yettel-web-moid&code_challenge=9e94a190-7eef-41bd-840d-e7daddcb2050&asid=prodmy-1",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=f04af402-d247-4c9c-bc30-aa1bfc81a73b&client_id=my-yettel-web-moid&code_challenge=84509fb2-b727-445a-aa52-8c2c62458375&asid=prodmy-2",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -4037,10 +4011,10 @@
     },
     {
       "url": "https://www.instagram.com/yettel/",
-      "status": 429,
+      "status": 200,
       "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
       "broken": false,
-      "classification": "review",
+      "classification": "ok",
       "error": null,
       "sources": [
         {
