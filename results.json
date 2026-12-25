@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T12:56:42.502440+00:00",
+  "checked_at": "2026-12-25T12:49:15.206013+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 224,
@@ -283,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=25fb6426-6057-426c-9a55-d79df07d2486&client_id=my-yettel-web-moid&code_challenge=cd99303f-be56-43ca-8f99-b0b4cc294502&asid=prodmy-1",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=5e6005a3-fcd7-4fcf-bf85-d0844463feae&client_id=my-yettel-web-moid&code_challenge=c465e128-e7c5-41ae-89a3-b39308d57ae9&asid=prodmy-2",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3988,7 +3988,7 @@
     {
       "url": "https://www.facebook.com/BulgariaYettel",
       "status": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FBulgariaYettel",
+      "final_url": "https://www.facebook.com/BulgariaYettel",
       "broken": false,
       "classification": "ok",
       "error": null,
