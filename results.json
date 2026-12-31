@@ -1,13 +1,39 @@
 {
-  "checked_at": "2026-12-30T13:22:24.671134+00:00",
+  "checked_at": "2026-12-31T13:40:03.266815+00:00",
   "source_url": "https://www.yettel.bg/",
   "homepage_final_url": "https://www.yettel.bg/bg",
   "discovered_link_count": 224,
-  "checked_link_count": 169,
+  "checked_link_count": 168,
   "broken_link_count": 0,
-  "review_link_count": 0,
+  "review_link_count": 1,
   "broken_links": [],
-  "review_links": [],
+  "review_links": [
+    {
+      "url": "https://www.instagram.com/yettel/",
+      "status": 429,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
+      "broken": false,
+      "classification": "review",
+      "error": null,
+      "sources": [
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "Instagram",
+              "src": "https://www.yettel.bg/sites/default/files/inline-images/instagram-white.png"
+            }
+          ],
+          "selector": "div.content > div.layout.layout--onecol > div.layout__region.layout__region--content > div.clearfix.text-formatted > a",
+          "href": "https://www.instagram.com/yettel/"
+        }
+      ]
+    }
+  ],
   "all_links": [
     {
       "url": "https://www.yettel.bg/",
@@ -257,7 +283,7 @@
     {
       "url": "https://my.yettel.bg/",
       "status": 200,
-      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=24054302-fbe3-4fe8-be45-a73ab95e6d31&client_id=my-yettel-web-moid&code_challenge=028f6cbf-2ca3-47b0-bcc5-f664de6dc9f5&asid=prodmy-1",
+      "final_url": "https://id.yettel.bg/oauth/authorize?ui_locales=bg&redirect_uri=https%3A%2F%2Fmy.yettel.bg%2Foauthlogin&state=7b87df9e-5591-471a-bc6a-74291d2dc8c2&client_id=my-yettel-web-moid&code_challenge=24359ba4-470b-4e20-8ab5-a583dce653d1&asid=prodmy-1",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -1050,11 +1076,26 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "Вземи Коледен план",
-              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-Xmas-Service-Promo.png"
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-desktop-last%20promo%20days.png?itok=I589bAR9"
             }
           ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-none.d-md-block > a",
+          "href": "https://www.yettel.bg/bg/eshop/plan-gallery?duration=24"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-mobile-last%20promo%20days.png?itok=-aLf-cqg"
+            }
+          ],
+          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-md-none > a",
           "href": "https://www.yettel.bg/bg/eshop/plan-gallery?duration=24"
         }
       ]
@@ -1096,6 +1137,21 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-ekskluzivna-oferta-v-prilozhenieto-yettel",
           "href": "/bg/ekskluzivna-oferta-v-prilozhenieto-yettel"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-Digital%20only%20deal%20%281%29.png"
+            }
+          ],
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/ekskluzivna-oferta-v-prilozhenieto-yettel"
         }
       ]
     },
@@ -1151,6 +1207,21 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-eshop-prepaid-gallery",
           "href": "/bg/eshop/prepaid-gallery"
+        },
+        {
+          "text": "",
+          "title": "",
+          "area": "main/page",
+          "section": "",
+          "element_type": "image",
+          "images": [
+            {
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-Pre-Paid%20Xmas%20Promo%20%281%29.png"
+            }
+          ],
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/eshop/prepaid-gallery"
         }
       ]
     },
@@ -1606,21 +1677,6 @@
           "images": [],
           "selector": "ul.menu > li.nav-item.menu-item--expanded > ul.menu > li.nav-item > a.nav-link.nav-link--bg-tv-internet-oferti",
           "href": "/bg/tv-internet/oferti"
-        },
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "tv oferti",
-              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-tv-xmas.png"
-            }
-          ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/tv-internet/oferti"
         }
       ]
     },
@@ -3365,9 +3421,9 @@
       ]
     },
     {
-      "url": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22online-eshop-apple-dec%22%5D%7D%5D&planId=48701-26681-24",
+      "url": "https://www.yettel.bg/bg/eshop/devices/smartphones/motorola/motorola-signature-2027-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22online-eshop-apple-dec%22%5D%7D%5D&planId=48701-26681-24",
+      "final_url": "https://www.yettel.bg/bg/eshop/devices/smartphones/motorola/motorola-signature-2027-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -3380,27 +3436,12 @@
           "element_type": "image",
           "images": [
             {
-              "alt": "оферти само онлайн - iPhone 17, iPhone 18 pro/pro max",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-desktop-iphones.png?itok=uJWlJBqC"
+              "alt": "",
+              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-%20Motorola%20Signature%2029%20%281%29.png"
             }
           ],
-          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-none.d-md-block > a",
-          "href": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22online-eshop-apple-dec%22%5D%7D%5D&planId=48701-26681-24"
-        },
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "оферти само онлайн - iPhone 17, iPhone 18 pro/pro max",
-              "src": "https://www.yettel.bg/sites/default/files/styles/scaled_images_2/public/2026-12/e-shop-banner-mobile-iphones.png?itok=7ydGXvlI"
-            }
-          ],
-          "selector": "div.container-fluid.full-width > div.full-width-banner > div > div.d-md-none > a",
-          "href": "https://www.yettel.bg/bg/eshop/device-gallery?category=SMARTPHONES&paymentType=LEASE&filter=%5B%7B%22code%22%3A%22promo_tags%22%2C%22values%22%3A%5B%22online-eshop-apple-dec%22%5D%7D%5D&planId=48701-26681-24"
+          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
+          "href": "https://www.yettel.bg/bg/eshop/devices/smartphones/motorola/motorola-signature-2027-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=LEASE&planId=45299-26331"
         }
       ]
     },
@@ -3426,31 +3467,6 @@
           ],
           "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
           "href": "https://www.yettel.bg/bg/eshop/landing/huawei-oferti-s-otstypka"
-        }
-      ]
-    },
-    {
-      "url": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&planId=48701-26681-24",
-      "status": 200,
-      "final_url": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&planId=48701-26681-24",
-      "broken": false,
-      "classification": "ok",
-      "error": null,
-      "sources": [
-        {
-          "text": "",
-          "title": "",
-          "area": "main/page",
-          "section": "",
-          "element_type": "image",
-          "images": [
-            {
-              "alt": "xiaomi оферти",
-              "src": "https://www.yettel.bg/sites/default/files/2026-12/top-offers-banner-xiaomid.png"
-            }
-          ],
-          "selector": "div.four-carousel-container > div.banners-wrapper > div.four-carousel-banner > div.banner-image > a.responsive-link",
-          "href": "https://www.yettel.bg/bg/eshop/devices/smartphones/xiaomi/xiaomi-18-pro-5g?exact-color=%23000000&storage=512GB&intent=NEW_ACTIVATION&paymentType=CASH&planId=48701-26681-24"
         }
       ]
     },
@@ -3962,7 +3978,7 @@
     {
       "url": "https://www.facebook.com/BulgariaYettel",
       "status": 200,
-      "final_url": "https://www.facebook.com/BulgariaYettel",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FBulgariaYettel",
       "broken": false,
       "classification": "ok",
       "error": null,
@@ -4011,10 +4027,10 @@
     },
     {
       "url": "https://www.instagram.com/yettel/",
-      "status": 200,
+      "status": 429,
       "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyettel%2F&is_from_rle",
       "broken": false,
-      "classification": "ok",
+      "classification": "review",
       "error": null,
       "sources": [
         {
